@@ -4,11 +4,11 @@
 #Omnichannel Appointment & Studio Analytics
 
 ## Project Team
-* **Adib Hasan**
-* **Hemanth Singh**
+* **Adib Hasan : AU25UG-001**
+* **Hemanth Singh :AU25UG-021**
 * **Sanika B Raj**
 * **Shahiba Arshiya Banu**
-* **Kudumala Ganga Siva Kumar Reddy**
+* **Kudumala Ganga Siva Kumar Reddy : AU25UG-016**
 
 ---
 
