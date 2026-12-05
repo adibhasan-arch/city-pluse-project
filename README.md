@@ -4,6 +4,7 @@
 #Omnichannel Appointment & Studio Analytics
 
 ## Project Team
+* **Adib Hasan**
 * **Hemanth Singh**
 * **Sanika B Raj**
 * **Shahiba Arshiya Banu**
