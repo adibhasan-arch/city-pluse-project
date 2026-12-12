@@ -2,7 +2,7 @@
 set -e
 
 echo "Initializing City Pulse Booking workspace..."
-mkdir -p data scripts
+mkdir -p data scripts reports
 
 if [ ! -d ".venv" ]; then
     python -m venv .venv
@@ -17,6 +17,6 @@ else
 fi
 
 python -m pip install --upgrade pip
-pip install -r requirements.txt
+pip install -r requirement.txt
 
 echo "Setup complete!"

@@ -1,0 +1,21 @@
+Service_Category,Booking_Status,Booking_Count,Revenue_Lost,Status_Share_Pct
+Fitness Studio,Attended,169,0.0,73.16
+Fitness Studio,Cancelled,18,2090.51,7.79
+Fitness Studio,No-Show,32,4599.03,13.85
+Fitness Studio,Rescheduled,12,0.0,5.19
+Home Consultation,Attended,194,0.0,80.83
+Home Consultation,Cancelled,9,4959.07,3.75
+Home Consultation,No-Show,24,13031.84,10.0
+Home Consultation,Rescheduled,13,0.0,5.42
+Personal Styling,Attended,161,0.0,74.88
+Personal Styling,Cancelled,10,4709.26,4.65
+Personal Styling,No-Show,28,13702.13,13.02
+Personal Styling,Rescheduled,16,0.0,7.44
+Tech Repair,Attended,151,0.0,72.25
+Tech Repair,Cancelled,15,3230.41,7.18
+Tech Repair,No-Show,24,4676.79,11.48
+Tech Repair,Rescheduled,19,0.0,9.09
+Wellness & Spa,Attended,175,0.0,81.02
+Wellness & Spa,Cancelled,11,3964.41,5.09
+Wellness & Spa,No-Show,24,10838.35,11.11
+Wellness & Spa,Rescheduled,6,0.0,2.78

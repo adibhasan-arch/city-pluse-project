@@ -1,0 +1,5 @@
+Lead_Time_Bucket,Booking_Count,Net_Revenue,ABV
+Same-Day,160,52302.54,326.89
+Short (1–3 days),480,146691.58,305.61
+Standard (4–7 days),147,45175.95,307.32
+Advance (>7 days),63,19332.01,306.86

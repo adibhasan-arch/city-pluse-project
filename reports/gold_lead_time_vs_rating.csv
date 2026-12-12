@@ -1,0 +1,5 @@
+Lead_Time_Bucket,Booking_Count,Mean_Experience_Rating
+Same-Day,160,4.62
+Short (1–3 days),480,4.48
+Standard (4–7 days),147,4.15
+Advance (>7 days),63,3.46

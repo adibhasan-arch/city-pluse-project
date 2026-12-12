@@ -1,0 +1,7 @@
+Payment_Mode,Booking_Count,Net_Revenue,ABV,Revenue_Share_Pct
+UPI,291,99746.39,342.77,37.85
+Credit Card,175,52677.05,301.01,19.99
+Debit Card,133,35184.75,264.55,13.35
+Pay at Venue,112,32399.76,289.28,12.3
+Digital Wallet,98,31994.4,326.47,12.14
+Unknown,41,11499.73,280.48,4.36

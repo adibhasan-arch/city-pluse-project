@@ -1,0 +1,5 @@
+Voucher_Tier,Booking_Count,Avg_Slots_Per_Booking,Avg_Net_Revenue_Per_Booking,Total_Net_Revenue
+0% (Full Price),330,2.28,347.15,114558.58
+1%–10% (Low),281,2.18,287.29,80727.24
+11%–20% (Medium),180,2.52,312.98,56335.89
+>20% (Deep),59,2.03,201.36,11880.37

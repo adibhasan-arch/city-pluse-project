@@ -1,0 +1,5 @@
+Booking_Status,Booking_Count,Gross_Revenue,Revenue_Lost,Booking_Share_Pct
+Attended,850,286839.88,0.0,76.51
+No-Show,132,46848.14,46848.14,11.88
+Rescheduled,66,24536.09,0.0,5.94
+Cancelled,63,18953.66,18953.66,5.67
